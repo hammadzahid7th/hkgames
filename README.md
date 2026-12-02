@@ -8,7 +8,7 @@ We build websites and small browser games.
   No ads, no accounts, no download. Plain JavaScript with no game engine.
   It has a daily challenge and 53 apple puzzle levels, works offline,
   and is available in English, French, Korean, Spanish and Japanese.
-- **[Second site name](https://example.com)**: one line about what it is.
+- **[letras bonitas fancy text generator](https://letrasbonitas.lat)**: a stylish and awesome fancy font generator.
 
 ## Guides I've written
 

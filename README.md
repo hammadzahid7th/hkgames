@@ -1,6 +1,6 @@
-# Hi, I'm Hammad Zahid
+# Hi,
 
-I build websites and small browser games.
+We build websites and small browser games.
 
 ## Things I've built
 
